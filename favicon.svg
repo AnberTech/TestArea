@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AnberTech Test">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="20" y1="8" x2="46" y2="56"><stop offset="0" stop-color="#e0a53a"/><stop offset=".36" stop-color="#3fb8c4"/><stop offset=".66" stop-color="#4a73e0"/><stop offset="1" stop-color="#b44fc4"/></linearGradient>
+    <clipPath id="c"><path d="M27 11V27L13.6 49.4A4.4 4.4 0 0 0 17.4 56H46.6A4.4 4.4 0 0 0 50.4 49.4L37 27V11Z"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0b0c12"/>
+  <g transform="translate(1.9200000000000017 1.9200000000000017) scale(0.94)">
+    <rect x="8" y="38" width="48" height="20" fill="url(#g)" clip-path="url(#c)"/>
+    <path d="M27 10V27L13.6 49.4A4.4 4.4 0 0 0 17.4 56H46.6A4.4 4.4 0 0 0 50.4 49.4L37 27V10M22.5 9.5H41.5" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="27" cy="47" r="2.6" fill="#fff" fill-opacity=".92"/><circle cx="36.5" cy="44" r="1.8" fill="#fff" fill-opacity=".8"/>
+  </g>
+</svg>
